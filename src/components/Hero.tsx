@@ -27,19 +27,19 @@ const Hero: React.FC = () => {
           <div className="space-y-8">
             <div className="space-y-4">
               <p className="text-lg sm:text-xl text-purple-300 font-medium animate-fade-in">
-                Hello, I'm
+                Assalamu Alaikum, I'm
               </p>
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight">
-                Alex Johnson
+                Dewan Md. Nafis Iqbal
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl gradient-text font-semibold">
-                Full Stack Developer
+                Undergraduate CSE Student at RUET | Cybersecurity & AI Enthusiast
               </h2>
             </div>
 
             <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
               I craft beautiful digital experiences with clean code and innovative solutions. 
-              Passionate about creating applications that make a difference.
+              Passionate about cybersecurity, artificial intelligence, and creating applications that make a difference.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -54,7 +54,7 @@ const Hero: React.FC = () => {
               
               <div className="flex space-x-4">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/DewanNafis"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 glass rounded-full text-white hover:bg-white/20 
@@ -63,7 +63,7 @@ const Hero: React.FC = () => {
                   <Github size={24} />
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://linkedin.com/in/dewannafisiqbal"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 glass rounded-full text-white hover:bg-white/20 
@@ -72,7 +72,7 @@ const Hero: React.FC = () => {
                   <Linkedin size={24} />
                 </a>
                 <a
-                  href="mailto:alex@example.com"
+                  href="mailto:dewannafisiqbal@gmail.com"
                   className="p-3 glass rounded-full text-white hover:bg-white/20 
                            transition-all duration-300 hover:scale-110"
                 >

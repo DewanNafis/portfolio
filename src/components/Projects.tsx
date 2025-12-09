@@ -37,42 +37,32 @@ const Projects: React.FC = () => {
   const projects: Project[] = [
     {
       id: 1,
-      title: "E-Commerce Platform",
-      description: "A full-stack e-commerce solution built with React, Node.js, and PostgreSQL. Features include user authentication, payment processing, inventory management, and real-time analytics dashboard.",
-      image: "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "Node.js", "PostgreSQL", "Stripe", "AWS"],
-      githubUrl: "https://github.com",
-      demoUrl: "https://demo.com",
+      title: "CyberGuard - Cybersecurity Log Analysis Platform",
+      description: "Developed a web-based cybersecurity dashboard to monitor, analyze, and manage security logs in real-time. Built interactive dashboard features including log activity monitoring, threat-level charts, top sources visualization, and system health indicators. Designed advanced log search, filtering, and export functionality (CSV) for efficient log management. Integrated real-time threat detection and alerting; AI-powered threat analysis is currently under development. Developed backend APIs using Node.js and Express; SQLite database for users, logs, and threat intelligence. Frontend implemented with React, TypeScript, Tailwind CSS, and Recharts for data visualization.",
+      image: "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=600",
+      technologies: ["React", "TypeScript", "Node.js", "Express", "SQLite", "Tailwind CSS", "Recharts"],
+      githubUrl: "https://github.com/DewanNafis",
+      demoUrl: "#",
       featured: true
     },
     {
       id: 2,
-      title: "Task Management App",
-      description: "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features. Built with modern React patterns and WebSocket integration.",
-      image: "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "TypeScript", "Socket.io", "MongoDB"],
-      githubUrl: "https://github.com",
-      demoUrl: "https://demo.com",
+      title: "MealkyWay - Milk Delivery Web App",
+      description: "Built a full-stack milk-delivery platform using Node.js, Express, SQLite and a responsive vanilla-JS frontend with secure authentication. Designed RESTful APIs, admin dashboards, CRUD operations and customer order workflows with real-time pricing and validation. Added DB initialization/backup tools and deployment guides, enabling migration to PostgreSQL and hosting on Heroku/Railway/Render. Academic Project for CSE 3100.",
+      image: "https://images.pexels.com/photos/248412/pexels-photo-248412.jpeg?auto=compress&cs=tinysrgb&w=600",
+      technologies: ["Node.js", "Express", "SQLite", "JavaScript", "HTML/CSS", "REST API"],
+      githubUrl: "https://github.com/DewanNafis",
+      demoUrl: "#",
       featured: true
     },
     {
       id: 3,
-      title: "Weather Analytics Dashboard",
-      description: "Interactive weather dashboard with data visualization, historical trends, and predictive analytics. Integrates multiple weather APIs and provides customizable widgets.",
-      image: "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["Vue.js", "D3.js", "Python", "FastAPI"],
-      githubUrl: "https://github.com",
-      demoUrl: "https://demo.com",
-      featured: false
-    },
-    {
-      id: 4,
-      title: "AI Content Generator",
-      description: "AI-powered content generation tool using OpenAI's GPT models. Features content optimization, SEO analysis, and multi-format export capabilities.",
-      image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["Next.js", "OpenAI API", "Tailwind CSS", "Prisma"],
-      githubUrl: "https://github.com",
-      demoUrl: "https://demo.com",
+      title: "MyCash - Console-based E-Wallet (C++)",
+      description: "Developed a demo e-wallet system with user registration, masked PIN entry, OTP verification, cash-in/cash-out, send money, and bill payments. Implemented per-user transaction history with file-based storage (Members.txt, history.txt) and real-time disk updates. Ensured validation through mobile/PIN checks, balance control, and basic input sanitization. Built using C++ (g++/MinGW) with plain-text I/O. Academic Project for CSE 1204 (OOP).",
+      image: "https://images.pexels.com/photos/50987/money-card-business-credit-card-50987.jpeg?auto=compress&cs=tinysrgb&w=600",
+      technologies: ["C++", "OOP", "File I/O", "Data Structures"],
+      githubUrl: "https://github.com/DewanNafis",
+      demoUrl: "#",
       featured: false
     }
   ];

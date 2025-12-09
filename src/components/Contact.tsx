@@ -63,19 +63,19 @@ const Contact: React.FC = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'alex@example.com',
-      href: 'mailto:alex@example.com'
+      value: 'dewannafisiqbal@gmail.com',
+      href: 'mailto:dewannafisiqbal@gmail.com'
     },
     {
       icon: Phone,
       label: 'Phone',
-      value: '+1 (555) 123-4567',
-      href: 'tel:+15551234567'
+      value: '+880 1750 404106',
+      href: 'tel:+8801750404106'
     },
     {
       icon: MapPin,
       label: 'Location',
-      value: 'San Francisco, CA',
+      value: 'President Ziaur Rahman Hall, RUET, Rajshahi',
       href: '#'
     }
   ];
